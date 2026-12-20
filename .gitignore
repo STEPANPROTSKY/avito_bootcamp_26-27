@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.venv-ml/
+.cache/
+task.md
+weights/
+data/
+answer.csv
+
+*.safetensors
